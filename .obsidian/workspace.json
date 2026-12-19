@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "6c3764152f52e324",
+    "type": "split",
+    "children": [
+      {
+        "id": "1fa43a642d572d03",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3fc6449241857b39",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c66d0d607b060395",
+    "type": "split",
+    "children": [
+      {
+        "id": "7a5aab0b9e21e7cd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "995edace448c619c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "dc2b315766d86b0c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "187bc6388e290940",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 353.5
+  },
+  "right": {
+    "id": "8e065f1f8b0726b8",
+    "type": "split",
+    "children": [
+      {
+        "id": "0f177de928516253",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "63a2a972499df9cb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "cdaf064e41f8b371",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "vault/faculty-brief-vault/AI Literacy for Educators.md.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ab1c6f865272a6a2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "29fbdb7e2c1fd888",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b13dc3a06cae751b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "vault/faculty-brief-vault/AI Literacy for Educators.md.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3fc6449241857b39",
+  "lastOpenFiles": [
+    "vault/faculty-brief_again_try-vault/Academic Integrity in the AI Era.md",
+    "vault/faculty-brief_again_try_another-vault/index.md.md",
+    "vault/faculty-brief_again_try-vault/AI Literacy for Educators.md",
+    "vault/faculty-brief_again_try_another-vault/Prompt Engineering for Academic Research.md",
+    "vault/faculty-brief_again_try_another-vault/Personalized Learning with AI.md",
+    "vault/faculty-brief_again_try_another-vault/Generative AI in Higher Education.md",
+    "vault/faculty-brief_again_try_another-vault/Generative AI in Higher Education - Knowledge Map.md",
+    "vault/faculty-brief_again_try_another-vault/Ethical Use of AI in Academia.md",
+    "vault/faculty-brief_again_try_another-vault/Collaborative Human-AI Learning.md",
+    "vault/faculty-brief_again_try_another-vault/AI-Enhanced Assessment Methods.md",
+    "vault/faculty-brief_again_try_another-vault/AI-Driven Curriculum Development.md",
+    "vault/faculty-brief_again_try_another-vault/AI Literacy for Educators.md",
+    "vault/faculty-brief_again_try_another-vault/Academic Integrity in the AI Era.md",
+    "vault/faculty-brief_again_try_another-vault",
+    "vault/faculty-brief_again_try-vault/AI-Enhanced Assessment Methods.md",
+    "vault/faculty-brief-2026-12-18-1158.md",
+    "vault/faculty-brief_again_try-vault/Prompt Engineering for Academic Research.md",
+    "vault/faculty-brief_again_try-vault/Personalized Learning with AI.md",
+    "vault/faculty-brief_again_try-vault/Generative AI in Higher Education - Knowledge Map.md",
+    "vault/faculty-brief_again_try-vault/Generative AI in Higher Education.md",
+    "vault/faculty-brief_again_try-vault/Ethical Use of AI in Academia.md",
+    "vault/faculty-brief_again_try-vault/Collaborative Human-AI Learning.md",
+    "vault/faculty-brief_again_try-vault/AI-Driven Curriculum Development.md",
+    "vault/faculty-brief_again_try-vault",
+    "vault/faculty-brief_again-vault/Academic Integrity in the AI Era.md.md",
+    "Prompt Engineering for Academic Research.md",
+    "vault/faculty-brief_again-vault/AI Literacy for Educators.md.md",
+    "vault/faculty-brief_again-vault/Collaborative Human-AI Learning.md.md",
+    "vault/faculty-brief_again-vault"
+  ]
+}

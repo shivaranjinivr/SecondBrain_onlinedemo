@@ -6,6 +6,7 @@
       {
         "id": "1fa43a642d572d03",
         "type": "tabs",
+        "dimension": 73.57679914070891,
         "children": [
           {
             "id": "3fc6449241857b39",
@@ -15,6 +16,49 @@
               "state": {},
               "icon": "lucide-git-fork",
               "title": "Graph view"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b1b2b688524fc7a6",
+        "type": "tabs",
+        "dimension": 26.423200859291086,
+        "children": [
+          {
+            "id": "4e75eeb7b060e6c2",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.7132754626224416,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Local graph"
             }
           }
         ]
@@ -95,7 +139,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "collapseAll": false,
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -113,7 +157,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "vault/faculty-brief-vault/AI Literacy for Educators.md.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -156,7 +199,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "vault/faculty-brief-vault/AI Literacy for Educators.md.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -165,12 +207,12 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -185,6 +227,13 @@
   },
   "active": "3fc6449241857b39",
   "lastOpenFiles": [
+    "vault/Notes/AI Curriculum Design.md",
+    "vault/faculty-briefvault/Academic Integrity in the AI Era.md",
+    "BIT.md",
+    "vault/faculty-briefvault/Personalized Learning Paths with AI.md",
+    "Untitled.canvas",
+    "vault/Notes",
+    "digests/ai-news-2026-12-17-21-49.md",
     "vault/faculty-brief_again_try-vault/Academic Integrity in the AI Era.md",
     "vault/faculty-brief_again_try_another-vault/index.md.md",
     "vault/faculty-brief_again_try-vault/AI Literacy for Educators.md",
@@ -206,13 +255,7 @@
     "vault/faculty-brief_again_try-vault/Generative AI in Higher Education - Knowledge Map.md",
     "vault/faculty-brief_again_try-vault/Generative AI in Higher Education.md",
     "vault/faculty-brief_again_try-vault/Ethical Use of AI in Academia.md",
-    "vault/faculty-brief_again_try-vault/Collaborative Human-AI Learning.md",
-    "vault/faculty-brief_again_try-vault/AI-Driven Curriculum Development.md",
     "vault/faculty-brief_again_try-vault",
-    "vault/faculty-brief_again-vault/Academic Integrity in the AI Era.md.md",
-    "Prompt Engineering for Academic Research.md",
-    "vault/faculty-brief_again-vault/AI Literacy for Educators.md.md",
-    "vault/faculty-brief_again-vault/Collaborative Human-AI Learning.md.md",
     "vault/faculty-brief_again-vault"
   ]
 }
